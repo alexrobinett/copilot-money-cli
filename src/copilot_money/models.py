@@ -23,6 +23,7 @@ class SecurityType(str, Enum):
     CRYPTO = "CRYPTO"
     BOND = "BOND"
     CASH = "CASH"
+    DERIVATIVE = "DERIVATIVE"
     OTHER = "OTHER"
 
 
